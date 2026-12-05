@@ -1,5 +1,5 @@
 package lista11.atividade1;
 
 public interface cobraTarifa {
-    public void calcularTarifa();
+    public double calcularTarifa();
 }

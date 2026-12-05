@@ -14,13 +14,21 @@ abstract public class conta {
     }
 
     public double creditar() {
-        return saldo;
+        return this.saldo;
     }
 
     public double debitar() {
-        return saldo;
+        return this.saldo;
     }
 
-    abstract public double atualizarSaldo();
+    public double getSaldo() {
+        return this.saldo;
+    }
+
+    public void setSaldo(double saldo) {
+        this.saldo = saldo;
+    }
+
+    abstract public void atualizar();
 
 }
